@@ -1,0 +1,4 @@
+role_family,period,hires,annual_salary,days_to_fill,external_recruiting_cost,internal_recruiting_cost,interview_hours_per_hire,loaded_hourly_rate,onboarding_cost_per_hire,project_delay_cost,early_attrition_rate
+Data Engineer,2026-Q1,4,95000,62,38000,12000,28,70,4500,20000,0.15
+Software Engineer,2026-Q2,6,85000,55,42000,15000,24,65,4000,15000,0.10
+Data Scientist,2026-Q3,3,100000,70,30000,10000,32,75,5000,25000,0.12
